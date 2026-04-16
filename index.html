@@ -1,102 +1,122 @@
-
 <!DOCTYPE html>
 <html lang="id">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Tulisan Jeki</title>
-    <style>
-        body {
-            font-family: Arial, sans-serif;
-            margin: 0;
-            background-color: #f4f4f4;
-        }
-        header {
-            background: #222;
-            color: white;
-            padding: 20px;
-            text-align: center;
-        }
-        nav {
-            display: flex;
-            justify-content: center;
-            gap: 10px;
-            background: #333;
-            padding: 10px;
-        }
-        nav button {
-            background: #555;
-            color: white;
-            border: none;
-            padding: 10px 15px;
-            border-radius: 5px;
-            cursor: pointer;
-        }
-        nav button:hover {
-            background: #ff9800;
-        }
-        .container {
-            width: 90%;
-            max-width: 800px;
-            margin: 20px auto;
-        }
-        .post {
-            background: white;
-            padding: 20px;
-            margin-bottom: 20px;
-            border-radius: 10px;
-            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
-        }
-        .post h2 {
-            margin-top: 0;
-        }
-        .date {
-            color: gray;
-            font-size: 14px;
-        }
-        .category {
-            font-size: 12px;
-            color: white;
-            background: #ff9800;
-            padding: 3px 8px;
-            border-radius: 5px;
-            display: inline-block;
-            margin-bottom: 10px;
-        }
-        footer {
-            text-align: center;
-            padding: 15px;
-            background: #222;
-            color: white;
-            margin-top: 30px;
-        }
-    </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Jendela Aksara Ameera</title>
+
+<style>
+body {
+    font-family: 'Segoe UI', sans-serif;
+    margin: 0;
+    background: #f5f5f5;
+}
+
+header {
+    background: linear-gradient(135deg, #222, #444);
+    color: white;
+    padding: 30px 20px;
+    text-align: center;
+}
+
+nav {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    background: #333;
+    padding: 10px;
+}
+
+nav button {
+    background: #555;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 20px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+nav button:hover {
+    background: #ff9800;
+}
+
+.container {
+    width: 90%;
+    max-width: 800px;
+    margin: 20px auto;
+}
+
+.post {
+    background: white;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 15px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+.post:hover {
+    transform: translateY(-3px);
+}
+
+.post h2 {
+    margin-top: 0;
+}
+
+.date {
+    color: gray;
+    font-size: 14px;
+}
+
+.category {
+    font-size: 12px;
+    color: white;
+    background: #ff9800;
+    padding: 4px 10px;
+    border-radius: 20px;
+    display: inline-block;
+    margin-bottom: 10px;
+}
+
+.post p {
+    line-height: 1.6;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    background: #222;
+    color: white;
+    margin-top: 30px;
+}
+</style>
 </head>
+
 <body>
 
 <header>
-    <h1>JENDELA AKSARA AMEERA</h1>
-    <p>Kumpulan tulisan, cerita, karya dan pemikiran</p>
+<h1>JENDELA AKSARA AMEERA</h1>
+<p>Kumpulan tulisan, cerita, karya dan pemikiran</p>
 </header>
 
 <nav>
-    <button onclick="filterPosts('all')">Semua</button>
-    <button onclick="filterPosts('fase 1')">FASE 1</button>
-    <button onclick="filterPosts('fase 2')">FASE 2</button>
-    <button onclick="filterPosts('fase 3')">FASE 3</button>
-    <button onclick="filterPosts('lainnya')">Lainnya</button>
+<button onclick="filterPosts('all')">Semua</button>
+<button onclick="filterPosts('fase1')">FASE 1</button>
+<button onclick="filterPosts('fase2')">FASE 2</button>
+<button onclick="filterPosts('fase3')">FASE 3</button>
+<button onclick="filterPosts('fase4')">FASE 4</button>
 <button onclick="showAbout()">Tentang Saya</button>
-
 </nav>
 
-<div class="container">
+<div class="container" id="posts">
 
-    <div class="post" data-category="fase 1">
-        <span class="category">FASE 1</span>
-        <h2>Pelukmu di Pagi Hari</h2>
-        <p class="date">16 April 2026</p>
-        <p>
-
+<div class="post" data-category="fase1">
+<span class="category">FASE 1</span>
+<h2>Pelukmu di Pagi Hari</h2>
+<p class="date">16 April 2026</p>
+<p>
 aku bangun dengan mata yang baru membuka, <br>
 hangatmu sudah mengalir ke dalam udara, <br>
 dari selimut yang kau rapikan di atas tempat tidurku. <br>
@@ -169,19 +189,14 @@ biarkan pelukanmu tetap menghangatkan setiap pagi <br>
 yang datang untuk menyambutku. <br>
 Karena di setiap pelukmu, <br>
 ada dunia yang selalu sempurna. <br>
+</p>
+</div>
 
-
-
-        </p>
-    </div>
-
-    <div class="post" data-category="fase 1">
-        <span class="category">FASE 1</span>
-        <h2>Sepotong Senja</h2>
-        <p class="date">16 April 2026</p>
-        <p>
-
- <br>
+<div class="post" data-category="fase1">
+<span class="category">FASE 1</span>
+<h2>Sepotong Senja</h2>
+<p class="date">16 April 2026</p>
+<p>
 Di bawah langit yang mulai merona, <br>
 kita duduk berdua di beranda rumah, <br>
 senja datang dengan pelan, <br>
@@ -230,13 +245,14 @@ Dia membawa kenangan, <br>
 kenangan tentang tawa, tentang kehangatan, <br>
 tentang waktu yang hanya milik kita—  <br>
 sepotong senja yang tak pernah bisa dilupakan. <br>
+</p>
+</div>
 
-    <div class="post" data-category="fase 1">
-        <span class="category">FASE 1</span>
-        <h2>Apakah Kamu Kecewa, Mam?</h2>
-        <p class="date">16 April 2026</p>
-        <p>
-
+<div class="post" data-category="fase1">
+<span class="category">FASE 1</span>
+<h2>Apakah Kamu Kecewa, Mam?</h2>
+<p class="date">16 April 2026</p>
+<p>
 Aku ingat, <br>
 dulu aku pernah memecahkan piring kesayanganmu, <br>
 kau hanya bilang, <br>
@@ -306,77 +322,361 @@ karena aku menyepelekan waktu, <br>
 karena aku mengabaikan nasihatmu, <br>
 karena aku… terlalu sibuk membanggakan diriku <br>
 hingga lupa mencintaimu. <br>
+</p>
+</div>
 
 
-        </p>
-    </div>
+<div class="post" data-category="fase1">
+<span class="category">FASE 1</span>
+<h2>Fase Perpisahan</h2>
+<p class="date">16 April 2026</p>
+<p>
+Sore itu, <br>
+matahari menggantung lesu di ujung pohon pisang,   <br>
+angin masuk lewat celah dinding papan,   <br>
+dan aku yang masih bau tanah   <br>
+duduk di pangkuanmu sambil menggenggam krayon warna merah.   <br>
+ <br>
+ <br>
+“Mam…”   <br>
+kataku dengan suara yang belum sempurna melafalkan ‘r’,   <br>
+“Nanti kalo aku udah gede,   <br>
+aku mau beliin Mama rumah.”   <br>
+ <br>
+ <br>
+Tanganku menunjuk gambar di buku tulisku—   <br>
+rumah yang tak simetris,   <br>
+atapnya miring, pagar tanpa gerbang,   <br>
+tapi ada kamu berdiri di depan   <br>
+pakai daster bunga dan senyum yang lebar.   <br>
+ <br>
+ <br>
+Kau terdiam sesaat.   <br>
+Memandang gambar itu seperti sedang menatap masa depan,   <br>
+meski warnanya belepotan,   <br>
+dan awannya berwarna ungu.   <br>
+ <br>
+ <br>
+“Rumah, ya?”   <br>
+suaramu nyaris berbisik,   <br>
+seolah takut suara harapanmu sendiri   <br>
+bisa membuat janji kecil itu patah di udara. <br>
+ <br>
+ <br>
+Aku mengangguk penuh keyakinan,   <br>
+“Yang besar, Mam! Biar Mama bisa duduk-duduk   <br>
+di halaman… kita tanam bunga…   <br>
+terus Mama enggak usah capek lagi sikat baju kotorku,  <br>
+karena ada mesin cuci langsung kering.”   <br>
+ <br>
+ <br>
+Kau tertawa,   <br>
+tapi aku tahu, itu bukan tawa biasa.   <br>
+Ada air di sudut matamu,   <br>
+kau usap cepat, seolah malu menangis   <br>
+hanya karena sebuah mimpi dari bocah kecil yang belum lancar berhitung.   <br>
+ <br>
+ <br>
+“Boleh Mama percaya, Nak?”   <br>
+kau tanya lagi.   <br>
+Dan aku—dengan segala polosku—menjawab:   <br>
+“Percaya aja, Mam. Aku serius, kok.”   <br>
+ <br>
+ <br>
+Dan sejak itu,   <br>
+setiap kali kau duduk di tangga kayu rumah,   <br>
+sambil mengurut kakimu yang bengkak,   <br>
+kau selalu bilang pelan,   <br>
+“Nanti… kalo rumah dari kamu udah jadi,   <br>
+Mama mau simpan semua daster ini.   <br>
+Ganti yang baru.”   <br>
+ <br>
+ <br>
+Aku masih kecil saat itu,   <br>
+tapi aku mengerti sesuatu:   <br>
+janji bisa jadi sandaran hidup,   <br>
+walau hanya diucapkan sambil menggambar rumah dengan krayon murahan.   <br>
+ <br>
+ <br>
+Kau menyimpan janjiku seperti menyimpan benih,   <br>
+kau sirami dengan doa,   <br>
+kau pupuk dengan sabar…   <br>
+bahkan saat aku mulai lupa menyiraminya.   <br>
+ <br>
+ <br>
+Aku mulai tumbuh.   <br>
+Janji itu tenggelam di tumpukan PR sekolah,   <br>
+di celoteh teman sebaya,   <br>
+di suara televisi,   <br>
+di ambisi-ambisi baru yang kutemui di luar rumah.   <br>
+ <br>
+ <br>
+Tapi kau tidak pernah lupa.   <br>
+Setiap kali atap rumah bocor,   <br>
+kau bilang sambil tertawa kecil,   <br>
+“Nanti… kalo rumah dari kamu udah jadi, <br>  
+Mama enggak kehujanan lagi, ya?” <br>
+ <br>
+ <br>
+Setiap kali kau sakit pinggang   <br>
+karena mencuci tumpukan baju,   <br>
+kau hanya tersenyum,   <br>
+“Tenang saja… Mama kuat kok.   <br>
+Tunggu aja rumah itu, ya?” <br>
+ <br>
+ <br>
+Mam…  <br> 
+Kini aku jauh.   <br>
+Tinggal di kota yang kau hanya tahu dari acara sinetron.   <br>
+Di rumah kontrakan mungil,   <br>
+di tengah tumpukan kerja dan tagihan.   <br>
+ <br>
+ <br>
+Tapi suara itu…   <br>
+tatapan matamu saat kutunjukkan gambar itu…   <br>
+tak pernah benar-benar pergi.   <br>
+Itu bukan janji biasa, Mam.   <br>
+Itu janji besar—   <br>
+yang kuucap saat aku belum tahu   <br>
+betapa beratnya menepati harapan seseorang. <br>
+ <br>
+ <br>
+Dan aku terus berlari,   <br>
+mengejar versi kecil diriku   <br>
+yang pernah kau percaya begitu besar.   <br>
+Sampai akhirnya…   <br>
+rumah itu berdiri.   <br>
+Luas, terang, hangat,   <br>
+penuh ruang untukmu menanam bunga,   <br>
+untukmu duduk di teras sambil menyeruput teh sore.   <br>
+ <br>
+ <br>
+Tapi rumah itu sepi, Mam.   <br>
+Karena kau tak bisa lagi menempatinya.   <br>
+ <br>
+ <br>
+Kau telah lebih dulu mendapatkan rumah lain—   <br>
+yang tak bocor saat hujan,   <br>
+tak panas saat siang,   <br>
+tak sempit saat kau rindu lega.   <br>
+ <br>
+ <br>
+Sebuah rumah…   <br>
+di surgaNya.   <br>
+Yang tak kubangun,  <br> 
+tapi Dia hadiahkan untukmu,   <br>
+karena segala lelah dan sabarmu selama ini.   <br>
+ <br>
+ <br>
+Dan aku hanya bisa berdiri di beranda,   <br>
+menatap langit yang kau cintai,   <br>
+sambil berbisik:   <br>
+“Rumah ini akhirnya jadi, Mam…   <br>
+tapi izinkan aku tetap bermimpi,   <br>
+agar suatu saat nanti,   <br>
+aku bisa menyusul…   <br>
+dan tinggal bersamamu,   <br>
+di rumah yang jauh lebih indah dari segala yang bisa kubangun. <br>
+</p>
+</div>
 
-    <div class="post" data-category="fase 2">
-        <span class="category">FASE 2</span>
-        <h2>Fase Perpisahan</h2>
-        <p class="date">15 April 2026</p>
-        <p>
-            menceritakan tentang proses kedewasaan, berpisah dengan kenangan masa kecil, jauh dari rumah, dan mulai kehilangan jari diri .
-        </p>
-    </div>
+<div class="post" data-category="fase1">
+<span class="category">FASE 1</span>
+<h2>Ada Namamu dalam Doaku</h2>
+<p class="date">16 April 2026</p>
+<p>
+Nak,   <br>
+kau tahu kenapa pagi selalu datang padamu dengan lembut? <br>
+Kenapa rezeki sering tiba tanpa kau undang? <br>
+Kenapa hatimu kuat menghadapi badai, <br>
+walau kadang kau sendiri mengira akan tumbang? <br>
+ <br>
+ <br>
+Itu karena sejak kecil… <br>
+aku punya kebiasaan yang mungkin tak pernah kau sadari. <br>
+Saat kau tidur nyenyak, <br>
+dengan dengkuran kecil dan pipi yang masih belepotan sisa susu, <br>
+aku menatapmu lama, <br>
+lalu berbisik pada Tuhan: <br>
+“Ya Allah… jagalah anak ini. <br>
+Angkat segala resahnya, lancarkan jalannya, <br>
+dan bahagiakan hatinya… meski aku tak ada bersamanya.” <br>
+ <br>
+ <br>
+Setiap kau demam—aku merintih lebih keras dari tubuhmu. <br>
+Setiap kau kecewa—hatiku seolah ikut retak. <br>
+Dan setiap kali kau tersenyum—dunia serasa memberi cahaya lebih terang dari biasanya. <br>
+ <br>
+ <br>
+Doaku tak pernah rumit, Nak. <br>
+Aku tak minta kau jadi orang besar, <br>
+tak minta kau punya mobil, gedung, atau nama di koran. <br>
+Aku hanya minta satu: <br>
+jadikan anakku orang yang baik, <br>
+yang tetap tahu jalan pulang, <br>
+meski langkahnya pergi sejauh bintang. <br>
+Itu sudah lebih dari cukup bagiku. <br>
+ <br>
+ <br>
+Kadang, aku berpikir, <br>
+apa yang bisa kulakukan untukmu lebih banyak lagi? <br>
+Tapi aku tahu, <br>
+tak ada yang lebih kuat dari sebuah doa yang selalu terucap, <br>
+dari malam-malam penuh air mata yang kutahan, <br>
+dari sabar yang kuletakkan di setiap langkahmu. <br>
+ <br>
+ <br>
+Kau mungkin pikir <br>
+kesuksesanmu datang dari kerja kerasmu sendiri. <br>
+Tapi, Nak… <br>
+ada doa yang setiap malam naik pelan-pelan, <br>
+tanpa suara, tanpa nama. <br>
+Ada air mata yang jatuh diam-diam <br>
+di sajadah tua yang mulai luntur warnanya. <br>
+ <br>
+ <br>
+Aku tak meminta dunia untukmu, <br>
+hanya satu permintaan: <br>
+jadikan hatimu lapang, <br>
+dan segala kesulitanmu, biar menjadi pelajaran yang mendewasakan. <br>
+Biar langkahmu tak pernah goyah, <br>
+meski di jalan yang penuh rintangan. <br>
+ <br>
+ <br>
+Itulah sebabnya, <br>
+kau sering diselamatkan saat hampir jatuh. <br>
+Itulah kenapa pintu-pintu terbuka <br>
+meski kuncinya belum kau genggam. <br>
+Karena Tuhan tak tega pada hamba yang tiap malam <br>
+mengirimkan namamu dalam tangis yang tulus. <br>
+ <br>
+ <br>
+Dan saat kau bersujud, <br>
+sambil menyebut harapanmu satu per satu, <br>
+percayalah, Nak— <br>
+aku sudah lebih dulu menyebutnya sejak bertahun-tahun lalu. <br>
+Sebelum kau terluka, <br>
+aku sudah memohonkan kesembuhan untukmu. <br>
+Saat kau terjatuh, <br>
+aku sudah berdoa agar kau bangkit kembali, lebih kuat. <br>
+ <br>
+ <br>
+Kini, meski jarak memisahkan kita, <br>
+aku tetap merasakan bangga di setiap prestasimu. <br>
+Aku tak perlu ada di sana, <br>
+karena aku tahu, <br>
+setiap kali foto itu masuk ke WhatsApp-ku, <br>
+setiap kali cerita itu sampai di telingaku, <br>
+aku sudah merasa seperti ada di sana— <br>
+menyaksikanmu berdiri, <br>
+meraih semua yang kau impikan. <br>
+ <br>
+ <br>
+Aku tersenyum, meski hanya di dalam hati, <br>
+ketika melihatmu mengenakan jas formal di acara penting, <br>
+atau foto-foto yang kamu kirimkan, <br>
+yang kutunjukkan dengan bangga kepada keluarga kita— <br>
+“Lihat, ini anak saya… dia berhasil.” <br>
+Tak ada kebanggaan yang lebih besar bagiku, <br>
+meski aku hanya bisa tahu dari layar ponsel yang dingin, <br>
+tapi hatiku selalu hangat, <br>
+karena aku tahu, <br>
+itu adalah buah dari semua doa dan harapan yang tak pernah berhenti. <br>
+ <br>
+ <br>
+Jadi… <br>
+apapun yang kau kejar, <br>
+apapun yang kau impikan, <br>
+jangan lupa, <br>  
+ada satu doa ibu yang tak pernah meminta kembali, <br>
+selalu mengalir, <br>
+selalu melindungi, <br>
+meski tubuhnya tak lagi bisa berdiri di sampingmu. <br>
+ <br>
+ <br>
+Aku tak pernah menuntut, <br>
+karena aku tahu, <br>
+segala yang kau capai adalah bagian dari apa yang kita doa-kan bersama. <br>
+Dan meski mungkin aku tak lagi di sini, <br>
+meski aku sudah tak bisa lagi memelukmu, <br>
+doaku akan selalu mengalir, <br>
+seperti sungai yang tak pernah berhenti memberi. <br>
+ <br>
+ <br>
+Percayalah, Nak… <br>
+di setiap langkahmu, <br>
+ada aku yang akan selalu menemanimu dalam doa, <br>
+menyertai setiap langkahmu, <br>
+menanti saat kau bisa kembali pulang, <br>
+untuk bercerita, untuk berbagi, <br>
+dan untuk mengenang segala hal yang pernah kita lewati bersama. <br>
+ <br>
+</p>
+</div>
 
-    <div class="post" data-category="fase 3">
-        <span class="category">FASE 3</span>
-        <h2>Fase Perantauan</h2>
-        <p class="date">14 April 2026</p>
-        <p>
-            menceritakan perjalanan jauh dari rumah, bertahan hidup seorang diri, berbekal doa dan harapan mereka.
-        </p>
-    </div>
+<div class="post" data-category="fase2">
+<span class="category">FASE 2</span>
+<h2>Fase Perpisahan</h2>
+<p class="date">16 April 2026</p>
+<p>
+Menceritakan tentang proses kedewasaan dan perpisahan dari rumah.
+</p>
+</div>
 
-    <div class="post" data-category="fase 4">
-        <span class="category">FASE 4</span>
-        <h2>Fase Kehilangan</h2>
-        <p class="date">13 April 2026</p>
-        <p>
-            fase yang akan sulit diceritakan.
-        </p>
-    </div>
+<div class="post" data-category="fase3">
+<span class="category">FASE 3</span>
+<h2>Fase Perantauan</h2>
+<p class="date">14 April 2026</p>
+<p>
+Perjalanan jauh dari rumah, bertahan hidup dengan doa.
+</p>
+</div>
 
+<div class="post" data-category="fase4">
+<span class="category">FASE 4</span>
+<h2>Fase Kehilangan</h2>
+<p class="date">13 April 2026</p>
+<p>
+Fase paling emosional dalam perjalanan hidup.
+</p>
+</div>
 
 </div>
 
 <div class="container" id="about" style="display:none;">
-    <div class="post">
-        <h2>Tentang Saya</h2>
-        <p>
-            Saya adalah Tuan Muda Jeki, seorang penulis yang menuangkan
-            kerinduan, perjalanan, dan pencarian makna hidup melalui kata-kata.
-        </p>
-        <p>
-            Website ini adalah rumah bagi setiap cerita yang pernah saya tulis,
-            dari puisi, cerpen, hingga esai.
-        </p>
-    </div>
+<div class="post">
+<h2>Tentang Saya</h2>
+<p>
+Seorang anak yang sekarang selalu bercerita dengan AI.
+</p>
+<button onclick="showPosts()">Kembali</button>
+</div>
 </div>
 
 <footer>
-    <p>© 2026 Aksara Ameera</p>
+<p>© 2026 Aksara Ameera</p>
 </footer>
 
 <script>
 function filterPosts(category) {
-    let posts = document.querySelectorAll('.post');
-    posts.forEach(post => {
-        if (category === 'all' || post.dataset.category === category) {
-            post.style.display = 'block';
-        } else {
-            post.style.display = 'none';
-        }
-    });
+let posts = document.querySelectorAll('#posts .post');
+posts.forEach(post => {
+if (category === 'all' || post.dataset.category === category) {
+post.style.display = 'block';
+} else {
+post.style.display = 'none';
+}
+});
+}
+
+function showAbout() {
+document.getElementById('posts').style.display = 'none';
+document.getElementById('about').style.display = 'block';
 }
 
 function showPosts() {
-    let posts = document.querySelector('.container');
-    let about = document.getElementById('about');
-
-    posts.style.display = 'block';
-    about.style.display = 'none';
+document.getElementById('posts').style.display = 'block';
+document.getElementById('about').style.display = 'none';
 }
 </script>
 

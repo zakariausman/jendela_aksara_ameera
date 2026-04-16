@@ -1,0 +1,173 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tulisan Jeki</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background-color: #f4f4f4;
+        }
+        header {
+            background: #222;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+        nav {
+            display: flex;
+            justify-content: center;
+            gap: 10px;
+            background: #333;
+            padding: 10px;
+        }
+        nav button {
+            background: #555;
+            color: white;
+            border: none;
+            padding: 10px 15px;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+        nav button:hover {
+            background: #ff9800;
+        }
+        .container {
+            width: 90%;
+            max-width: 800px;
+            margin: 20px auto;
+        }
+        .post {
+            background: white;
+            padding: 20px;
+            margin-bottom: 20px;
+            border-radius: 10px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+        .post h2 {
+            margin-top: 0;
+        }
+        .date {
+            color: gray;
+            font-size: 14px;
+        }
+        .category {
+            font-size: 12px;
+            color: white;
+            background: #ff9800;
+            padding: 3px 8px;
+            border-radius: 5px;
+            display: inline-block;
+            margin-bottom: 10px;
+        }
+        footer {
+            text-align: center;
+            padding: 15px;
+            background: #222;
+            color: white;
+            margin-top: 30px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>JENDELA AKSARA AMEERA</h1>
+    <p>Kumpulan tulisan, cerita, karya dan pemikiran</p>
+</header>
+
+<nav>
+    <button onclick="filterPosts('all')">Semua</button>
+    <button onclick="filterPosts('puisi')">Puisi</button>
+    <button onclick="filterPosts('cerpen')">Cerpen</button>
+    <button onclick="filterPosts('pemikiran')">Pemikiran</button>
+    <button onclick="filterPosts('lainnya')">Lainnya</button>
+<button onclick="showAbout()">Tentang Saya</button>
+
+</nav>
+
+<div class="container">
+
+    <div class="post" data-category="puisi">
+        <span class="category">Puisi</span>
+        <h2>Judul Puisi</h2>
+        <p class="date">16 April 2026</p>
+        <p>
+            Ini contoh puisi. Bisa kamu isi dengan karya dari buku kamu.
+        </p>
+    </div>
+
+    <div class="post" data-category="cerpen">
+        <span class="category">Cerpen</span>
+        <h2>Judul Cerpen</h2>
+        <p class="date">15 April 2026</p>
+        <p>
+            Ini contoh cerpen pendek.
+        </p>
+    </div>
+
+    <div class="post" data-category="pemikiran">
+        <span class="category">Pemikiran</span>
+        <h2>Judul Pemikiran</h2>
+        <p class="date">14 April 2026</p>
+        <p>
+            Ini contoh tulisan bersumber dari pemikiran.
+        </p>
+    </div>
+
+    <div class="post" data-category="lainnya">
+        <span class="category">Lainnya</span>
+        <h2>Judul</h2>
+        <p class="date">13 April 2026</p>
+        <p>
+            Ini berisi tulisan yang lain.
+        </p>
+    </div>
+
+
+</div>
+
+<div class="container" id="about" style="display:none;">
+    <div class="post">
+        <h2>Tentang Saya</h2>
+        <p>
+            Saya adalah Tuan Muda Jeki, seorang penulis yang menuangkan
+            kerinduan, perjalanan, dan pencarian makna hidup melalui kata-kata.
+        </p>
+        <p>
+            Website ini adalah rumah bagi setiap cerita yang pernah saya tulis,
+            dari puisi, cerpen, hingga esai.
+        </p>
+    </div>
+</div>
+
+<footer>
+    <p>© 2026 Aksara Ameera</p>
+</footer>
+
+<script>
+function filterPosts(category) {
+    let posts = document.querySelectorAll('.post');
+    posts.forEach(post => {
+        if (category === 'all' || post.dataset.category === category) {
+            post.style.display = 'block';
+        } else {
+            post.style.display = 'none';
+        }
+    });
+}
+
+function showPosts() {
+    let posts = document.querySelector('.container');
+    let about = document.getElementById('about');
+
+    posts.style.display = 'block';
+    about.style.display = 'none';
+}
+</script>
+
+</body>
+</html>
